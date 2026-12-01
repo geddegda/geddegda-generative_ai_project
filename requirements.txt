@@ -1,0 +1,3 @@
+openai
+oci_genai_auth
+gradio
